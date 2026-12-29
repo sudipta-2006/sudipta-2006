@@ -3,7 +3,7 @@
 <h1 align="center"> I'm Sudipta Adhikari</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=B.Tech+IT+Student;Java+Developer;DSA+Learner;Web+Developer;Future+Software+Engineer🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=B.Tech+IT+Student;Java+Developer;DSA+Learner;Automation+Learner;AI+ML+Learning; Future+Software+Engineer🚀" />
 </p>
 
 ---
@@ -12,9 +12,9 @@
 
 🎓 B.Tech in Information Technology at MCKV Institute Of Engineering.
 
-🌱 Currently learning **Java, DSA, Operating Systems, Compiler Design & Web Development**
+🌱 Currently learning **Java, DSA, SQL**
 
-💡 Interested in **Software Development, Backend Development, and Open Source**
+💡 Interested in **Software Development,Automation, Quality Testing, and Open Source**
 
 🎯 Goal: Become a Software Engineer.
 
